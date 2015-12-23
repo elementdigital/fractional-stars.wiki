@@ -1,1 +1,1 @@
-Welcome to the startfract wiki!
+Welcome to the starfract wiki!
