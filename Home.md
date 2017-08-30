@@ -1,1 +1,1 @@
-Welcome to the starfract wiki!
+Welcome to the fractional-stars wiki!
